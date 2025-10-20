@@ -1,0 +1,44 @@
+[
+  {
+    "agent_id": "agent_1",
+    "address": "0x5e0e9651A7876fa4812D017FEbbe28311328F280",
+    "encrypted_private_key": "gAAAAABo6_cJaX9pJtkb8j6CdUOl7xnBbFlYxj-UHNaLQ8rwDY_c4i8dGMCzUuKl_a7WLxNrGZKT7H0H79bJ74zWlYZicUUeONDCvQw626rgms51yBWCEWgtp4oHOMdrJ44Plll0X-LV_lMcBjNGR53nhBQyTIKCqkwEaisowtxwT1jg8FmyLGQ=",
+    "balance": 10.0
+  },
+  {
+    "agent_id": "agent_2",
+    "address": "0x800E54477840e8e2D2185c669020719d5685886d",
+    "encrypted_private_key": "gAAAAABo6_cJ4AhzfFMcDdbZFogtYQ7udLeJkbfUVIrLefgdiw-Q451MGvOcz2SOa-ERnqUbABxswifLJAjqOAuiOSgMxCJaLLM8oEeK8XL5nwp9H427AVVt4-Q_n78B5nb2QC0_xhEbtISUEeSx6QFb7TyyMV4yCKkYx4CEPm76xOwXNEJKNx4=",
+    "balance": 10.0
+  },
+  {
+    "agent_id": "agent_3",
+    "address": "0x9172cAA806015Ba13f401c49BdCa2A827D8990BD",
+    "encrypted_private_key": "gAAAAABo6_cJZAhyPT44yDl1ic2BBdRhofeEZ0j3bMVWHO-WceTQrvHJ5g2p6Gv679HH9PjCypVknuD1wbEBkQNyWYoQjz89EIXpsavBJWJ8oMq1xgGCEg8wKldnWgKYPIp8MUtZamFx3RIp6285V8-M876ValwY524UvKPkqMRh2HP3CGS9zDY=",
+    "balance": 10.0
+  },
+  {
+    "agent_id": "agent_4",
+    "address": "0x1D6637327e05254F94Acb6109b1e4DAc69816a91",
+    "encrypted_private_key": "gAAAAABo6_cJuF5vdWPgNFOcCZHjo89TDT-1oI9cdNOlx0bcL6QVnOk1d8i34GN_zixipDvTw1OxfNvwviTyZQTzQlw23k6meCwvWPd-hd6o5_pJZWlQkhkEtX5K__tboUoIj9U5iwuUyEtfUrx10revWFUKcK4ZpMVYOmavypCSbG5aNsWSNJQ=",
+    "balance": 10.0
+  },
+  {
+    "agent_id": "agent_5",
+    "address": "0xB6459252c30D3230321826618a66b5A9FD3F3efb",
+    "encrypted_private_key": "gAAAAABo6_cJJYI6KdXfFC8GXkWgZO7GkUzkpExyQ_JoLK00jqQKq44csxRwePWaDUbIndySaYFftj_1aYwT0fBADX9ESM5y7M9ODpPlQ-aOlq7si-6eCbmVEijzQ7i2f0PKVTenwgdIzbu-8dP9OgTAYlXBPEgkr7HfutvEUaC3Q7aqUAtAVro=",
+    "balance": 10.0
+  },
+  {
+    "agent_id": "agent_6",
+    "address": "0xEfBd4726ad2a1C7413D3c85A77A93372922B36AF",
+    "encrypted_private_key": "gAAAAABo6_cJKQAX2xTOccDcNAo3B8G97EkDVzxzJhCipMoxkxFAwoLjdp8Iw1D4QUznpOgUjYRv7ih-5UCqt3PKy7z66tf4r0SDrFRbovl-Jp-uGSji58RoY8JyT-6y6FRzxeoQHSVP7KoN2teHJzdekh6tnJ7BFjeYAgeXTDeBqQvYEUR3Cxc=",
+    "balance": 10.0
+  },
+  {
+    "agent_id": "agent_7",
+    "address": "0x01dA957e09f9e6610b6b8f593C7690dF0c9fEDDe",
+    "encrypted_private_key": "gAAAAABo6_cJAsCr09ip8TRht4cKTQRwQcaU0m9YBGY5PpR8tIUTAeu81s--wjdSj5RfFnzwlQVXV4aotm8k3hw5g0RslrSh0_1pcIvtJzQNpHf0kSZYqhOkyAQmz5uemdaXHocNvCvkK99aFwcUmZ7Tf25BPMt9NK77i2hvVKflFjwqRbTXArc=",
+    "balance": 10.0
+  }
+]
